@@ -1,0 +1,17 @@
+# .NET
+bin/
+obj/
+*.user
+*.suo
+.vs/
+*.DotSettings.user
+
+# Node.js
+node_modules/
+.next/
+.env.local
+
+# General
+*.log
+.DS_Store
+Thumbs.db
