@@ -1,0 +1,101 @@
+Hi,
+
+I've gone through your brief and reviewed the Realty Boris site. Here's a summary of what the Mahir Realtors website will include, followed by a few questions I need answered before we start building.
+
+
+WHAT THE WEBSITE WILL DO
+========================
+
+Property Listings & Categories
+- Full property listings for Sales, Rentals, Airbnb & Short-Stay, Land & Plots, Commercial Properties, Agricultural Land, Hotels, and Property Developments
+- Each listing will have a photo gallery, full property details, location on a map, agent contact info, and enquiry/viewing request buttons
+- Dedicated pages for each category so users can browse by what they're looking for
+
+Search & Filters
+- Smart location search: Region → County → Town → Neighbourhood (covers all 47 counties)
+- Filter by price range, property type, bedrooms, bathrooms, size, furnishing, and amenities
+- Sort results by price, newest, or popularity
+- Map view so users can search properties visually
+
+WhatsApp Integration
+- Floating WhatsApp button on every page
+- Each property listing will have a WhatsApp button that sends a pre-filled message with the property name and link
+- Each agent will have their own WhatsApp contact link
+
+Customer Enquiries & Viewing Requests
+- "Enquire About This Property" form on every listing
+- "Schedule a Viewing" form with preferred date and time
+- "Call Back Request" option
+- All enquiries stored in the admin dashboard and forwarded to the assigned agent by email
+
+Property Submissions
+- Property owners can submit their property for listing through a form on the site
+- Submissions go into a review queue — admin approves or rejects before they go live
+
+Agent Management
+- Agent profiles with photo, bio, areas served, and contact details
+- Agent directory page so clients can find and contact agents directly
+- Each agent linked to their assigned listings
+
+Admin Dashboard
+- Add, edit, and remove property listings
+- Upload and manage property photos
+- Manage agents and their assignments
+- View and respond to all enquiries
+- Review and approve property submissions from the public
+- Manage blog posts and site content
+- View site analytics and stats
+
+Property Management Services
+- Dedicated page for property management services offered by Mahir Realtors
+
+Blog & Market Insights
+- Articles on market updates, area guides, buying tips, and investment advice
+- Helps with SEO so the site ranks on Google for property searches in Kenya
+
+SEO & Performance
+- Clean, search-engine-friendly URLs for every listing and page
+- Fast loading, optimised for mobile (most users will be on phones)
+- Social media preview cards when links are shared on WhatsApp, Facebook, etc.
+
+Design
+- Clean, modern, professional look — better than the dark, heavy feel of the Boris site
+- Mobile-first design with a sticky bottom bar (WhatsApp, Call, Share) on phones
+- Consistent branding throughout
+
+Future-Ready (not in the first build, but the system will be built to support these later)
+- M-Pesa online payments for deposits, rent, and booking fees
+- Diaspora property services
+- Developer partnership pages
+- Featured/promoted listings (paid placement)
+- User accounts with saved properties and search alerts
+- Mortgage calculator
+- Virtual tours
+- SMS notifications
+
+
+QUESTIONS BEFORE WE START
+=========================
+
+1. BRANDING — Do you have a logo, colour scheme, or brand guidelines for Mahir Realtors? If not, would you like us to design a logo and pick the colours?
+
+2. CONTENT — Do you have existing property listings we should add to the site at launch? Who will be writing property descriptions and blog posts going forward?
+
+3. AGENTS — How many agents will be on the platform at launch?
+
+4. PHOTOS — Do you have professional property photos ready, or should we use placeholder images for now?
+
+5. PRIORITY REGIONS — Which counties or towns should we focus on first? All 47 counties will be in the system, but we can highlight your strongest markets on the homepage.
+
+6. DOMAIN — Do you have a domain name (e.g. mahirrealtors.co.ke)? If not, we'll need to register one.
+
+7. EMAIL — Do you need a business email set up (e.g. info@mahirrealtors.co.ke)?
+
+8. LEGAL — Are there any regulatory requirements or licences for running a real estate platform in Kenya that we should display on the site?
+
+9. SOCIAL MEDIA — Do you have social media accounts (Instagram, Facebook, Twitter/X, TikTok) we should link to from the site?
+
+10. TIMELINE — When do you need the site live? This helps us plan what goes into the first version versus what we add later.
+
+
+Let me know your answers and we'll get started.
