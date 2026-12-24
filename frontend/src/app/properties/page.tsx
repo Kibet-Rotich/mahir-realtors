@@ -1,6 +1,6 @@
 'use client';
 
-import { useState, useCallback, useRef } from 'react';
+import { useState, useCallback, useRef, Suspense } from 'react';
 import { useSearchParams, useRouter } from 'next/navigation';
 import { FiGrid, FiList } from 'react-icons/fi';
 import { useProperties } from '@/hooks/useProperties';
@@ -35,6 +35,14 @@ function parseInitialFilters(searchParams: URLSearchParams): PropertyFilters {
 }
 
 export default function PropertiesPage() {
+  return (
+    <Suspense fallback={<div className="max-w-7xl mx-auto px-4 py-6"><div className="animate-pulse h-96 bg-warm-100 rounded-2xl" /></div>}>
+      <PropertiesContent />
+    </Suspense>
+  );
+}
+
+function PropertiesContent() {
   const searchParams = useSearchParams();
   const router = useRouter();
   const [view, setView] = useState<'grid' | 'list'>('grid');
