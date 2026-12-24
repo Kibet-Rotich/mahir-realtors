@@ -17,7 +17,8 @@ export default function PropertyCard({ property }: Props) {
   const badgeClass =
     property.listingType === 'Sale' ? 'badge-sale' :
     property.listingType === 'Rent' ? 'badge-rent' :
-    property.listingType === 'Airbnb' ? 'badge-airbnb' : badge.color;
+    property.listingType === 'Airbnb' ? 'badge-airbnb' :
+    property.listingType === 'ShortStay' ? 'badge-shortstay' : 'badge-sale';
 
   return (
     <Link href={`/properties/${property.slug}`} className="group block">
