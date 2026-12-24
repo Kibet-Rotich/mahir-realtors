@@ -1,0 +1,6 @@
+@MahirRealtors.API_HostAddress = http://localhost:5186
+
+GET {{MahirRealtors.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

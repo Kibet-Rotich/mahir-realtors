@@ -23,6 +23,8 @@ public class AppDbContext : IdentityDbContext<ApplicationUser>
     {
         base.OnModelCreating(builder);
 
+        var isSqlite = Database.ProviderName?.Contains("Sqlite", StringComparison.OrdinalIgnoreCase) == true;
+
         // Property
         builder.Entity<Property>(e =>
         {
@@ -32,9 +34,12 @@ public class AppDbContext : IdentityDbContext<ApplicationUser>
             e.HasIndex(p => p.ListingType);
             e.HasIndex(p => p.Price);
             e.HasIndex(p => p.IsFeatured);
-            e.Property(p => p.Price).HasColumnType("decimal(18,2)");
-            e.Property(p => p.SizeInSqm).HasColumnType("decimal(18,2)");
-            e.Property(p => p.SizeInAcres).HasColumnType("decimal(18,4)");
+            if (!isSqlite)
+            {
+                e.Property(p => p.Price).HasColumnType("decimal(18,2)");
+                e.Property(p => p.SizeInSqm).HasColumnType("decimal(18,2)");
+                e.Property(p => p.SizeInAcres).HasColumnType("decimal(18,4)");
+            }
 
             e.HasOne(p => p.Location)
                 .WithMany(l => l.Properties)
@@ -125,8 +130,11 @@ public class AppDbContext : IdentityDbContext<ApplicationUser>
         builder.Entity<PropertySubmission>(e =>
         {
             e.HasIndex(ps => ps.Status);
-            e.Property(ps => ps.Price).HasColumnType("decimal(18,2)");
-            e.Property(ps => ps.SizeInSqm).HasColumnType("decimal(18,2)");
+            if (!isSqlite)
+            {
+                e.Property(ps => ps.Price).HasColumnType("decimal(18,2)");
+                e.Property(ps => ps.SizeInSqm).HasColumnType("decimal(18,2)");
+            }
         });
 
         SeedData(builder);

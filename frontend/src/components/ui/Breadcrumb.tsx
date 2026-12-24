@@ -12,15 +12,15 @@ interface Props {
 
 export default function Breadcrumb({ items }: Props) {
   return (
-    <nav className="flex items-center flex-wrap gap-1 text-sm text-gray-500 mb-4">
+    <nav className="flex items-center flex-wrap gap-1 text-sm text-warm-500 mb-4">
       <Link href="/" className="hover:text-primary-600 transition-colors">Home</Link>
       {items.map((item, i) => (
         <span key={i} className="flex items-center gap-1">
-          <FiChevronRight size={14} className="text-gray-400" />
+          <FiChevronRight size={14} className="text-warm-400" />
           {item.href ? (
             <Link href={item.href} className="hover:text-primary-600 transition-colors">{item.label}</Link>
           ) : (
-            <span className="text-gray-900 font-medium">{item.label}</span>
+            <span className="text-warm-800 font-medium">{item.label}</span>
           )}
         </span>
       ))}

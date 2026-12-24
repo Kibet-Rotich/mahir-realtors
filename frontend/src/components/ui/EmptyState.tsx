@@ -16,15 +16,15 @@ export default function EmptyState({
 }: Props) {
   return (
     <div className="text-center py-16 px-4">
-      <div className="inline-flex items-center justify-center w-16 h-16 bg-gray-100 rounded-full mb-4">
-        <FiSearch size={28} className="text-gray-400" />
+      <div className="inline-flex items-center justify-center w-16 h-16 bg-warm-100 rounded-full mb-4">
+        <FiSearch size={28} className="text-warm-400" />
       </div>
-      <h3 className="text-lg font-semibold text-gray-900 mb-1">{title}</h3>
-      <p className="text-sm text-gray-500 max-w-md mx-auto">{message}</p>
+      <h3 className="text-lg font-display font-semibold text-warm-800 mb-1">{title}</h3>
+      <p className="text-sm text-warm-500 max-w-md mx-auto">{message}</p>
       {actionLabel && actionHref && (
         <Link
           href={actionHref}
-          className="inline-flex items-center mt-4 px-5 py-2 bg-primary-600 hover:bg-primary-700 text-white text-sm font-medium rounded-lg transition-colors"
+          className="btn-primary inline-flex mt-4 text-sm"
         >
           {actionLabel}
         </Link>

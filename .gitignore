@@ -5,13 +5,38 @@ obj/
 *.suo
 .vs/
 *.DotSettings.user
+*.cache
+*.nupkg
 
-# Node.js
+# SQLite database files (generated at runtime)
+*.db
+*.db-shm
+*.db-wal
+
+# Node.js / Next.js
 node_modules/
 .next/
-.env.local
+out/
 
-# General
-*.log
-.DS_Store
+# Environment files
+.env
+.env.local
+.env.production.local
+.env.development.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
 Thumbs.db
+.DS_Store
+
+# Logs
+*.log
+npm-debug.log*
+
+# Uploads (user-generated content)
+backend/MahirRealtors.API/wwwroot/uploads/

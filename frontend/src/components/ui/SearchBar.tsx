@@ -47,9 +47,9 @@ export default function SearchBar() {
           <button
             key={tab.value}
             onClick={() => setActiveTab(tab.value)}
-            className={`px-6 py-2.5 text-sm font-semibold rounded-t-lg transition-colors ${
+            className={`px-6 py-2.5 text-sm font-semibold rounded-t-xl transition-colors ${
               activeTab === tab.value
-                ? 'bg-white text-primary-600 shadow-sm'
+                ? 'bg-white text-primary-700 shadow-sm border-b-2 border-b-secondary-500'
                 : 'bg-white/20 text-white hover:bg-white/30'
             }`}
           >
@@ -59,13 +59,13 @@ export default function SearchBar() {
       </div>
 
       {/* Search fields */}
-      <div className="bg-white rounded-b-xl rounded-tr-xl shadow-xl p-4">
+      <div className="bg-white rounded-b-2xl rounded-tr-2xl shadow-card p-4">
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3">
           {/* Location */}
           <select
             value={countyId}
             onChange={(e) => setCountyId(e.target.value)}
-            className="w-full px-3 py-2.5 border border-gray-200 rounded-lg text-sm text-gray-700 focus:ring-2 focus:ring-primary-600 focus:border-transparent outline-none"
+            className="select"
           >
             <option value="">All Locations</option>
             {counties?.map((county) => (
@@ -80,7 +80,7 @@ export default function SearchBar() {
             <select
               value={propertyType}
               onChange={(e) => setPropertyType(e.target.value)}
-              className="w-full px-3 py-2.5 border border-gray-200 rounded-lg text-sm text-gray-700 focus:ring-2 focus:ring-primary-600 focus:border-transparent outline-none"
+              className="select"
             >
               <option value="">All Types</option>
               {PROPERTY_TYPES.map((type) => (
@@ -97,7 +97,7 @@ export default function SearchBar() {
             value={minPrice}
             onChange={(e) => setMinPrice(e.target.value)}
             placeholder="Min Price (KSh)"
-            className="w-full px-3 py-2.5 border border-gray-200 rounded-lg text-sm text-gray-700 focus:ring-2 focus:ring-primary-600 focus:border-transparent outline-none"
+            className="input"
           />
 
           {/* Max Price */}
@@ -106,13 +106,13 @@ export default function SearchBar() {
             value={maxPrice}
             onChange={(e) => setMaxPrice(e.target.value)}
             placeholder="Max Price (KSh)"
-            className="w-full px-3 py-2.5 border border-gray-200 rounded-lg text-sm text-gray-700 focus:ring-2 focus:ring-primary-600 focus:border-transparent outline-none"
+            className="input"
           />
 
           {/* Search button */}
           <button
             onClick={handleSearch}
-            className="w-full flex items-center justify-center gap-2 px-6 py-2.5 bg-primary-600 hover:bg-primary-700 text-white font-semibold rounded-lg transition-colors"
+            className="btn-primary flex items-center justify-center gap-2"
           >
             <FiSearch size={18} />
             Search

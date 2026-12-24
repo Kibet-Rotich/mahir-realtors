@@ -31,13 +31,14 @@ export default function EnquiryForm({ propertyId, propertyTitle }: Props) {
 
   return (
     <form onSubmit={handleSubmit(onSubmit)} className="space-y-3">
-      <h3 className="font-semibold text-gray-900">Send an Enquiry</h3>
+      <h3 className="font-display font-semibold text-primary-700">Send an Enquiry</h3>
+      <div className="divider-gold" />
 
       <div>
         <input
           {...register('fullName', { required: 'Name is required' })}
           placeholder="Full Name *"
-          className="w-full px-3 py-2.5 border border-gray-200 rounded-lg text-sm focus:ring-2 focus:ring-primary-600 focus:border-transparent outline-none"
+          className="input"
         />
         {errors.fullName && <p className="text-xs text-red-500 mt-1">{errors.fullName.message}</p>}
       </div>
@@ -47,7 +48,7 @@ export default function EnquiryForm({ propertyId, propertyTitle }: Props) {
           {...register('email', { required: 'Email is required', pattern: { value: /^[^\s@]+@[^\s@]+\.[^\s@]+$/, message: 'Invalid email' } })}
           type="email"
           placeholder="Email Address *"
-          className="w-full px-3 py-2.5 border border-gray-200 rounded-lg text-sm focus:ring-2 focus:ring-primary-600 focus:border-transparent outline-none"
+          className="input"
         />
         {errors.email && <p className="text-xs text-red-500 mt-1">{errors.email.message}</p>}
       </div>
@@ -57,7 +58,7 @@ export default function EnquiryForm({ propertyId, propertyTitle }: Props) {
           {...register('phone', { required: 'Phone is required' })}
           type="tel"
           placeholder="Phone Number *"
-          className="w-full px-3 py-2.5 border border-gray-200 rounded-lg text-sm focus:ring-2 focus:ring-primary-600 focus:border-transparent outline-none"
+          className="input"
         />
         {errors.phone && <p className="text-xs text-red-500 mt-1">{errors.phone.message}</p>}
       </div>
@@ -67,7 +68,7 @@ export default function EnquiryForm({ propertyId, propertyTitle }: Props) {
           {...register('message', { required: 'Message is required' })}
           rows={3}
           placeholder="Your message..."
-          className="w-full px-3 py-2.5 border border-gray-200 rounded-lg text-sm focus:ring-2 focus:ring-primary-600 focus:border-transparent outline-none resize-none"
+          className="input resize-none"
         />
         {errors.message && <p className="text-xs text-red-500 mt-1">{errors.message.message}</p>}
       </div>
@@ -75,7 +76,7 @@ export default function EnquiryForm({ propertyId, propertyTitle }: Props) {
       <button
         type="submit"
         disabled={isSubmitting}
-        className="w-full py-2.5 bg-primary-600 hover:bg-primary-700 disabled:bg-gray-400 text-white font-semibold rounded-lg transition-colors"
+        className="btn-primary w-full disabled:bg-warm-400"
       >
         {isSubmitting ? 'Sending...' : 'Send Enquiry'}
       </button>
