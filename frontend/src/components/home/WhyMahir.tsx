@@ -28,21 +28,22 @@ export default function WhyMahir() {
     <section className="py-16 bg-white">
       <div className="max-w-7xl mx-auto px-4">
         <div className="text-center mb-10">
-          <h2 className="text-2xl md:text-3xl font-bold text-gray-900">Why Mahir Realtors?</h2>
-          <p className="text-gray-500 mt-1">Your trusted property partner across Kenya</p>
+          <h2 className="font-display text-2xl md:text-3xl font-bold text-primary-800">Why Mahir Realtors?</h2>
+          <p className="text-warm-600 mt-1">Your trusted property partner across Kenya</p>
+          <div className="divider-gold mx-auto mt-3" />
         </div>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
           {features.map((feature) => (
             <div
               key={feature.title}
-              className="text-center p-6 rounded-xl border border-gray-100 hover:border-primary-200 hover:shadow-sm transition-all"
+              className="text-center p-6 rounded-2xl bg-warm-50 border-t-4 border-t-secondary-400 border border-warm-200 hover:shadow-card transition-all duration-300"
             >
-              <div className="inline-flex items-center justify-center w-14 h-14 bg-primary-50 text-primary-600 rounded-xl mb-4">
+              <div className="inline-flex items-center justify-center w-14 h-14 bg-primary-50 text-secondary-500 rounded-xl mb-4">
                 {feature.icon}
               </div>
-              <h3 className="font-semibold text-gray-900 mb-2">{feature.title}</h3>
-              <p className="text-sm text-gray-500 leading-relaxed">{feature.description}</p>
+              <h3 className="font-semibold text-primary-700 mb-2">{feature.title}</h3>
+              <p className="text-sm text-warm-600 leading-relaxed">{feature.description}</p>
             </div>
           ))}
         </div>

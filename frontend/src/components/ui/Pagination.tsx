@@ -27,20 +27,20 @@ export default function Pagination({ page, totalPages, totalCount, onPageChange 
 
   return (
     <div className="flex flex-col sm:flex-row items-center justify-between gap-3 mt-8">
-      <p className="text-sm text-gray-500">
+      <p className="text-sm text-warm-500">
         Page {page} of {totalPages} &middot; {totalCount.toLocaleString()} results
       </p>
       <div className="flex items-center gap-1">
         <button
           onClick={() => onPageChange(page - 1)}
           disabled={page <= 1}
-          className="w-9 h-9 flex items-center justify-center rounded-lg border text-gray-600 hover:bg-gray-50 disabled:opacity-40 disabled:pointer-events-none transition-colors"
+          className="w-9 h-9 flex items-center justify-center rounded-lg border border-warm-300 text-warm-600 hover:bg-warm-100 disabled:opacity-40 disabled:pointer-events-none transition-colors"
         >
           <FiChevronLeft size={16} />
         </button>
         {pages.map((p, i) =>
           p === '...' ? (
-            <span key={`dots-${i}`} className="w-9 h-9 flex items-center justify-center text-gray-400 text-sm">
+            <span key={`dots-${i}`} className="w-9 h-9 flex items-center justify-center text-warm-400 text-sm">
               ...
             </span>
           ) : (
@@ -50,7 +50,7 @@ export default function Pagination({ page, totalPages, totalCount, onPageChange 
               className={`w-9 h-9 flex items-center justify-center rounded-lg text-sm font-medium transition-colors ${
                 p === page
                   ? 'bg-primary-600 text-white'
-                  : 'border text-gray-700 hover:bg-gray-50'
+                  : 'border border-warm-300 text-warm-700 hover:bg-warm-100'
               }`}
             >
               {p}
@@ -60,7 +60,7 @@ export default function Pagination({ page, totalPages, totalCount, onPageChange 
         <button
           onClick={() => onPageChange(page + 1)}
           disabled={page >= totalPages}
-          className="w-9 h-9 flex items-center justify-center rounded-lg border text-gray-600 hover:bg-gray-50 disabled:opacity-40 disabled:pointer-events-none transition-colors"
+          className="w-9 h-9 flex items-center justify-center rounded-lg border border-warm-300 text-warm-600 hover:bg-warm-100 disabled:opacity-40 disabled:pointer-events-none transition-colors"
         >
           <FiChevronRight size={16} />
         </button>

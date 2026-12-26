@@ -24,8 +24,6 @@ export default function LocationCascade({
   const { data: towns } = useLocationChildren(countyId);
   const { data: neighbourhoods } = useLocationChildren(townId);
 
-  const selectClasses = 'w-full px-3 py-2 border border-gray-200 rounded-lg text-sm focus:ring-2 focus:ring-primary-600 focus:border-transparent outline-none';
-
   return (
     <div className={`space-y-2 ${className}`}>
       <select
@@ -33,11 +31,8 @@ export default function LocationCascade({
         onChange={(e) => {
           const val = e.target.value ? Number(e.target.value) : undefined;
           onRegionChange(val);
-          onCountyChange(undefined);
-          onTownChange(undefined);
-          onNeighbourhoodChange(undefined);
         }}
-        className={selectClasses}
+        className="select"
       >
         <option value="">Select Region</option>
         {regions?.map((r) => (
@@ -50,10 +45,8 @@ export default function LocationCascade({
         onChange={(e) => {
           const val = e.target.value ? Number(e.target.value) : undefined;
           onCountyChange(val);
-          onTownChange(undefined);
-          onNeighbourhoodChange(undefined);
         }}
-        className={selectClasses}
+        className="select"
         disabled={!regionId}
       >
         <option value="">Select County</option>
@@ -67,9 +60,8 @@ export default function LocationCascade({
         onChange={(e) => {
           const val = e.target.value ? Number(e.target.value) : undefined;
           onTownChange(val);
-          onNeighbourhoodChange(undefined);
         }}
-        className={selectClasses}
+        className="select"
         disabled={!countyId}
       >
         <option value="">Select Town / Area</option>
@@ -84,7 +76,7 @@ export default function LocationCascade({
           const val = e.target.value ? Number(e.target.value) : undefined;
           onNeighbourhoodChange(val);
         }}
-        className={selectClasses}
+        className="select"
         disabled={!townId}
       >
         <option value="">Select Neighbourhood</option>

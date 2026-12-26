@@ -29,7 +29,7 @@ export default function ImageGallery({ images }: Props) {
       <div className="space-y-3">
         {/* Main image */}
         <div
-          className="relative aspect-[16/10] rounded-xl overflow-hidden bg-gray-100 cursor-pointer group"
+          className="relative aspect-[16/10] rounded-2xl overflow-hidden bg-warm-100 cursor-pointer group"
           onClick={() => setLightboxOpen(true)}
         >
           <Image
@@ -42,7 +42,7 @@ export default function ImageGallery({ images }: Props) {
           />
           <div className="absolute inset-0 bg-black/0 group-hover:bg-black/10 transition-colors" />
           {/* Image count badge */}
-          <div className="absolute bottom-3 right-3 bg-black/70 text-white px-3 py-1 rounded-full text-sm flex items-center gap-1.5">
+          <div className="absolute bottom-3 right-3 bg-primary-800/80 text-white px-3 py-1 rounded-full text-sm flex items-center gap-1.5">
             <FiCamera size={14} />
             {activeIndex + 1} / {sortedImages.length}
           </div>
@@ -72,8 +72,8 @@ export default function ImageGallery({ images }: Props) {
               <button
                 key={img.id}
                 onClick={() => setActiveIndex(i)}
-                className={`relative w-20 h-16 shrink-0 rounded-lg overflow-hidden border-2 transition-colors ${
-                  i === activeIndex ? 'border-primary-600' : 'border-transparent hover:border-gray-300'
+                className={`relative w-20 h-16 shrink-0 rounded-xl overflow-hidden border-2 transition-colors ${
+                  i === activeIndex ? 'border-secondary-500' : 'border-transparent hover:border-warm-300'
                 }`}
               >
                 <Image

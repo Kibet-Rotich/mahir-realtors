@@ -32,13 +32,14 @@ export default function ViewingRequestForm({ propertyId, propertyTitle }: Props)
 
   return (
     <form onSubmit={handleSubmit(onSubmit)} className="space-y-3">
-      <h3 className="font-semibold text-gray-900">Schedule a Viewing</h3>
+      <h3 className="font-display font-semibold text-primary-700">Schedule a Viewing</h3>
+      <div className="divider-gold" />
 
       <div>
         <input
           {...register('fullName', { required: 'Name is required' })}
           placeholder="Full Name *"
-          className="w-full px-3 py-2.5 border border-gray-200 rounded-lg text-sm focus:ring-2 focus:ring-primary-600 focus:border-transparent outline-none"
+          className="input"
         />
         {errors.fullName && <p className="text-xs text-red-500 mt-1">{errors.fullName.message}</p>}
       </div>
@@ -48,7 +49,7 @@ export default function ViewingRequestForm({ propertyId, propertyTitle }: Props)
           {...register('phone', { required: 'Phone is required' })}
           type="tel"
           placeholder="Phone Number *"
-          className="w-full px-3 py-2.5 border border-gray-200 rounded-lg text-sm focus:ring-2 focus:ring-primary-600 focus:border-transparent outline-none"
+          className="input"
         />
         {errors.phone && <p className="text-xs text-red-500 mt-1">{errors.phone.message}</p>}
       </div>
@@ -58,7 +59,7 @@ export default function ViewingRequestForm({ propertyId, propertyTitle }: Props)
           {...register('email', { required: 'Email is required' })}
           type="email"
           placeholder="Email Address *"
-          className="w-full px-3 py-2.5 border border-gray-200 rounded-lg text-sm focus:ring-2 focus:ring-primary-600 focus:border-transparent outline-none"
+          className="input"
         />
         {errors.email && <p className="text-xs text-red-500 mt-1">{errors.email.message}</p>}
       </div>
@@ -68,14 +69,14 @@ export default function ViewingRequestForm({ propertyId, propertyTitle }: Props)
           <input
             {...register('preferredDate', { required: 'Date required' })}
             type="date"
-            className="w-full px-3 py-2.5 border border-gray-200 rounded-lg text-sm focus:ring-2 focus:ring-primary-600 focus:border-transparent outline-none"
+            className="input"
           />
           {errors.preferredDate && <p className="text-xs text-red-500 mt-1">{errors.preferredDate.message}</p>}
         </div>
         <div>
           <select
             {...register('preferredTime', { required: 'Time required' })}
-            className="w-full px-3 py-2.5 border border-gray-200 rounded-lg text-sm focus:ring-2 focus:ring-primary-600 focus:border-transparent outline-none"
+            className="select"
           >
             <option value="">Select Time</option>
             {TIME_SLOTS.map((t) => (
@@ -91,14 +92,14 @@ export default function ViewingRequestForm({ propertyId, propertyTitle }: Props)
           {...register('message')}
           rows={2}
           placeholder="Additional notes (optional)"
-          className="w-full px-3 py-2.5 border border-gray-200 rounded-lg text-sm focus:ring-2 focus:ring-primary-600 focus:border-transparent outline-none resize-none"
+          className="input resize-none"
         />
       </div>
 
       <button
         type="submit"
         disabled={isSubmitting}
-        className="w-full py-2.5 bg-secondary-500 hover:bg-secondary-600 disabled:bg-gray-400 text-white font-semibold rounded-lg transition-colors"
+        className="w-full py-2.5 bg-secondary-500 hover:bg-secondary-600 disabled:bg-warm-400 text-white font-semibold rounded-xl transition-colors"
       >
         {isSubmitting ? 'Sending...' : 'Request Viewing'}
       </button>

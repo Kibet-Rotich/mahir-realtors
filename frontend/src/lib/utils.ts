@@ -49,7 +49,7 @@ export function getPropertyTypeLabel(type: string): string {
 
 export function getListingTypeBadge(type: ListingType): { label: string; color: string } {
   const found = LISTING_TYPES.find((t) => t.value === type);
-  return found || { label: type, color: 'bg-gray-500 text-white' };
+  return found || { label: type, color: 'bg-warm-500 text-white' };
 }
 
 export function generateSlug(text: string): string {

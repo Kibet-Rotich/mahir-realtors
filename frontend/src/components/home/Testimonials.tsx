@@ -31,11 +31,12 @@ const testimonials = [
 
 export default function Testimonials() {
   return (
-    <section className="py-16 bg-white">
+    <section className="py-16 bg-primary-700">
       <div className="max-w-7xl mx-auto px-4">
         <div className="text-center mb-10">
-          <h2 className="text-2xl md:text-3xl font-bold text-gray-900">What Our Clients Say</h2>
-          <p className="text-gray-500 mt-1">Trusted by hundreds of property buyers and sellers</p>
+          <h2 className="font-display text-2xl md:text-3xl font-bold text-white">What Our Clients Say</h2>
+          <p className="text-primary-200 mt-1">Trusted by hundreds of property buyers and sellers</p>
+          <div className="divider-gold mx-auto mt-3" />
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">

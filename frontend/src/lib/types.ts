@@ -39,7 +39,7 @@ export interface Property {
   floorNumber: number | null;
   furnishing: Furnishing;
   status: PropertyStatus;
-  propertyCondition: PropertyCondition;
+  condition: PropertyCondition;
   isFeatured: boolean;
   isVerified: boolean;
   address: string;
@@ -86,13 +86,13 @@ export interface PropertyFilters {
   listingType?: ListingType;
   minPrice?: number;
   maxPrice?: number;
-  bedrooms?: number;
-  bathrooms?: number;
+  minBedrooms?: number;
+  minBathrooms?: number;
   minSize?: number;
   maxSize?: number;
   furnishing?: Furnishing;
-  propertyCondition?: PropertyCondition;
-  amenities?: number[];
+  condition?: PropertyCondition;
+  amenityIds?: number[];
   isFeatured?: boolean;
   status?: PropertyStatus;
   sortBy?: 'newest' | 'priceAsc' | 'priceDesc' | 'popular';
@@ -115,7 +115,7 @@ export interface PropertyCreateInput {
   parking?: number;
   floorNumber?: number;
   furnishing: Furnishing;
-  propertyCondition: PropertyCondition;
+  condition: PropertyCondition;
   isFeatured?: boolean;
   address: string;
   latitude?: number;

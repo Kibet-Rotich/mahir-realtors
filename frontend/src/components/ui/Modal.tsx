@@ -25,17 +25,17 @@ export default function Modal({ isOpen, onClose, title, children }: Props) {
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center p-4">
       <div className="absolute inset-0 bg-black/50" onClick={onClose} />
-      <div className="relative bg-white rounded-xl shadow-xl max-w-lg w-full max-h-[90vh] overflow-y-auto animate-fade-in">
+      <div className="relative bg-white rounded-2xl shadow-xl max-w-lg w-full max-h-[90vh] overflow-y-auto animate-fade-in">
         {title && (
-          <div className="flex items-center justify-between px-5 py-4 border-b">
-            <h3 className="font-semibold text-gray-900">{title}</h3>
-            <button onClick={onClose} className="p-1 text-gray-400 hover:text-gray-600 transition-colors">
+          <div className="flex items-center justify-between px-5 py-4 border-b border-warm-200">
+            <h3 className="font-display font-semibold text-primary-700">{title}</h3>
+            <button onClick={onClose} className="p-1 text-warm-400 hover:text-warm-600 transition-colors">
               <FiX size={20} />
             </button>
           </div>
         )}
         {!title && (
-          <button onClick={onClose} className="absolute top-3 right-3 p-1 text-gray-400 hover:text-gray-600 transition-colors">
+          <button onClick={onClose} className="absolute top-3 right-3 p-1 text-warm-400 hover:text-warm-600 transition-colors">
             <FiX size={20} />
           </button>
         )}

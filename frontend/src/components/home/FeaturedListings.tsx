@@ -9,16 +9,17 @@ export default function FeaturedListings() {
   const { data: properties, isLoading } = useFeaturedProperties(8);
 
   return (
-    <section className="py-16 bg-gray-50">
+    <section className="py-16 bg-warm-100">
       <div className="max-w-7xl mx-auto px-4">
         <div className="flex items-center justify-between mb-8">
           <div>
-            <h2 className="text-2xl md:text-3xl font-bold text-gray-900">Featured Properties</h2>
-            <p className="text-gray-500 mt-1">Handpicked properties for you</p>
+            <h2 className="font-display text-2xl md:text-3xl font-bold text-primary-800">Featured Properties</h2>
+            <p className="text-warm-600 mt-1">Handpicked properties for you</p>
+            <div className="divider-gold mt-3" />
           </div>
           <Link
             href="/properties"
-            className="hidden sm:inline-flex items-center px-5 py-2 border border-primary-600 text-primary-600 hover:bg-primary-600 hover:text-white text-sm font-medium rounded-lg transition-colors"
+            className="hidden sm:inline-flex btn-secondary text-sm"
           >
             View All Properties
           </Link>
@@ -35,7 +36,7 @@ export default function FeaturedListings() {
         <div className="text-center mt-8 sm:hidden">
           <Link
             href="/properties"
-            className="inline-flex items-center px-6 py-2.5 bg-primary-600 hover:bg-primary-700 text-white font-medium rounded-lg transition-colors"
+            className="btn-primary inline-flex"
           >
             View All Properties
           </Link>
